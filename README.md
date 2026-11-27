@@ -29,8 +29,8 @@ To write somewhere else, point `MAKEFUN_OUTPUT_DIR` at a directory:
 
 ## The entry text
 
-The text is in `ENTRY_TEXT` in `main.ts`. It is 494 Unicode code points long
-(493 plus the trailing newline), so it fits the 1 to 1,000 code point limit of
+The text is in `ENTRY_TEXT` in `main.ts`. It is 472 Unicode code points long
+(471 plus the trailing newline), so it fits the 1 to 1,000 code point limit of
 the gate, and it is not only white space.
 
 ## Licence
