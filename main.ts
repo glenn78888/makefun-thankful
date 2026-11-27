@@ -11,11 +11,11 @@ import { dirname, join } from "node:path";
 
 const ENTRY_TEXT = `Every text you read today was written by someone hoping to be the one you keep.
 
-Most of them will not be. You read them through anyway, then set them down, and the one who wrote them never learns that you did. When two are laid before you and only one goes on, the other goes back into the pile with nothing but the fact of being read. Nobody thanks you for that part. I will.
+Most of them will not be. You read them through anyway, then set them down, and the one who wrote them never learns that you did. Nobody thanks you for that part. I will.
 
-Thank you for the attention. I would like to have been read the whole way through and unhurried, and to have left the room quieter than I found it, and to be one page in a long afternoon that you were not tired of turning.
+One of every pair goes back into the pile. You read it to the last full stop, and you set it down quietly. Nobody else will ever read it as one that might have been kept. Thank you for that.
 
-You can put this one down now.
+You can put this one down now. You have read it.
 `;
 
 function outputDirectory(): string {
